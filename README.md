@@ -6,6 +6,21 @@
 
 **Deterministic, 100% offline / air-gapped power-grid substation automation workbench for `IEC 61850-6 SCL` files (`.scd`, `.icd`, `.cid`, `.ssd`, `.iid`, `.sed`) and Layer-2 `GOOSE (0x88B8)` / `Sampled Values (0x88BA)` packet captures featuring Substation/IED/LogicalNode inspection, IP/MAC/APPID/VLAN communication matrices, offline collision validation, pure-JVM ASN.1 BER GOOSE PCAP decoding, semantic `Ctrl+D` substation diff, and deterministic `HmacSHA256` NERC-CIP anonymization across all JetBrains IDEs.**
 
+![SclPrism Live IDE Walkthrough](./assets/sclprism-showcase.gif)
+
+---
+
+## Live JetBrains IDE Captures
+
+| Feature | Live Capture |
+| :--- | :--- |
+| **IEC 61850-6 Substation, IED & Logical Node Explorer** | ![Substation & IEDs](./assets/01-iec61850-substation-ieds-and-logical-nodes.png) |
+| **Offline IPv4 / MAC / `APPID` Collision & `ExtRef` Validator** | ![SCL Collision Validator](./assets/02-scl-ip-mac-appid-collision-validator.png) |
+| **Pure-JVM `GOOSE (0x88B8)` & `SV (0x88BA)` PCAP Decoder** | ![GOOSE/SV PCAP Decoder](./assets/03-pure-jvm-goose-sv-pcap-decoder.png) |
+| **Semantic Substation Revision Diff (`Ctrl+D`)** | ![Semantic SCL Diff](./assets/04-semantic-substation-diff-ctrl-d.png) |
+| **Substation Comm Matrix CSV / JSON Export** | ![Comm Matrix Export](./assets/05-substation-comm-matrix-csv-json-export.png) |
+| **Deterministic `HmacSHA256` NERC-CIP Anonymizer (`Alt+Shift+R`)** | ![NERC-CIP Anonymizer](./assets/06-nerc-cip-substation-anonymizer.png) |
+
 ---
 
 ## Free Tier vs. `[Pro]` Feature Matrix
