@@ -1,8 +1,9 @@
 # SclPrism IEC 61850 Viewer — Offline Power-Grid SCL (`.scd`/`.icd`/`.cid`), GOOSE/SV PCAP & NERC-CIP Workbench for JetBrains IDEs
 
+[![JetBrains Marketplace](https://img.shields.io/badge/JetBrains_Marketplace-SclPrism_%2337169-087CFA)](https://plugins.jetbrains.com/plugin/37169-sclprism-iec-61850-viewer)
 [![Portal](https://img.shields.io/badge/Docs_%26_Reference-ediprism.github.io%2Fscl%2F-1D4ED8)](https://ediprism.github.io/scl/)
 [![Execution](https://img.shields.io/badge/Execution-100%25_Offline_%26_Air--Gapped-10B981)](https://ediprism.github.io/privacy.html)
-[![Platform](https://img.shields.io/badge/JetBrains_IDEs-2025.1%2B_(IDEA_%2F_CLion_%2F_PyCharm_%2F_Rider)-087CFA)](https://plugins.jetbrains.com/vendor/21745)
+[![Platform](https://img.shields.io/badge/JetBrains_IDEs-2025.1%2B_(IDEA_%2F_CLion_%2F_PyCharm_%2F_Rider)-087CFA)](https://plugins.jetbrains.com/plugin/37169-sclprism-iec-61850-viewer)
 
 **Deterministic, 100% offline / air-gapped power-grid substation automation workbench for `IEC 61850-6 SCL` files (`.scd`, `.icd`, `.cid`, `.ssd`, `.iid`, `.sed`) and Layer-2 `GOOSE (0x88B8)` / `Sampled Values (0x88BA)` packet captures featuring Substation/IED/LogicalNode inspection, IP/MAC/APPID/VLAN communication matrices, offline collision validation, pure-JVM ASN.1 BER GOOSE PCAP decoding, semantic `Ctrl+D` substation diff, and deterministic `HmacSHA256` NERC-CIP anonymization across all JetBrains IDEs.**
 
